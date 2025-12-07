@@ -4,18 +4,8 @@ A menu application that allows users to view the current offerings of the chef.
 
 ## Kgomotso Mbele
 
-ST10467825
+Repository link: https://github.com/KgomotsoMbele/MenuApp
 
-st10467825@vcconnect.edu.za
-kgomotsombele@outlook.com
-
-Repository link: [(https://github.com/KgomotsoMbele/ST10467825-ChefMenuApp)]
-
-Module: MAST5112 — Mobile Application Scripting
-
-Part 2 YouTube link: [Video](https://youtu.be/X03iqC-fkDg)
-
-Part 3 YouTube link: 
 
 ## Project Overview
 
