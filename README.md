@@ -73,11 +73,11 @@ Enhancing the customer experience by displaying the menu clearly, including dish
 
 1. Clone this repository:
 
-   `git clone https://github.com/KgomotsoMbele/ST10467825-ChefMenuApp`
+   `git clone https://github.com/KgomotsoMbele/MenuApp`
 
 2. Navigate to the project repository:
 
-   `cd ST10467825-ChefMenuApp`
+   `cd MenuApp`
 
 3. Install dependencies:
 
